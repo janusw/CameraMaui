@@ -45,6 +45,8 @@ jobs:
 
   macBuild:
     runs-on: xcode-27
+    permissions:
+      contents: read
     steps:
     - uses: actions/checkout@v6
       with:
